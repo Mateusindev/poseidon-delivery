@@ -1,0 +1,1659 @@
+{
+  "loja": {
+    "nome": "Poseidon Bistrô & Café",
+    "slogan": "Do frescor do mar ao aroma do café.",
+    "mensagem_topo": "Experiencie nossa culinária.",
+    "endereco": "Rua Eudes Cardoso, 1027 - Messejana, Fortaleza/CE",
+    "whatsapp": "5585999559698",
+    "avaliacao": 5.0,
+    "logo": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/stores/logo/17899457836ab067b7dddf1.jpeg",
+    "banner": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/stores/background/17482934766834d7645f111.png",
+    "cores_atuais": {
+      "primaria": "#0081a8",
+      "fundo": "#ffffee",
+      "descricao_categoria": "#d3e8e5"
+    },
+    "pedido_minimo": 25,
+    "retirada_no_local": true,
+    "agendamento_max_dias": 30,
+    "pede_horario_entrega_retirada": true,
+    "horarios_cadastrados": {
+      "turno1": {
+        "dom": "06:30-18:00",
+        "seg": "06:30-23:00",
+        "qua": "06:30-23:00",
+        "qui": "06:30-23:00",
+        "sex": "06:30-23:00",
+        "sab": "06:30-23:00"
+      },
+      "turno2_todos_os_dias": "18:00-22:00",
+      "obs": "terça só tem o turno 2 (18:00-22:00); turnos se sobrepõem — revisar com o dono"
+    },
+    "taxa_entrega_por_km": {
+      "1": 5,
+      "2": 7,
+      "3": 10,
+      "4": 12,
+      "5": 14,
+      "6": 16,
+      "7": 18,
+      "8": 20,
+      "acima_de_8": "não entrega"
+    },
+    "pagamento_na_entrega": [
+      "Dinheiro",
+      "PIX (chave exibida após o envio)",
+      "Cartão de Débito (maquininha)",
+      "Cartão de Crédito (maquininha)",
+      "Visa",
+      "MasterCard",
+      "Elo"
+    ],
+    "programa_indicacao": true
+  },
+  "categorias": [
+    {
+      "nome": "Mais pedidos no Poseidon",
+      "descricao": "Não sabe o que pedir? Comece por aqui! Selecionamos os mais pedidos da casa.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17926396676ad982b3e22f5.jpeg",
+      "itens": [
+        {
+          "nome": "Camarão da Baiana",
+          "descricao": "Filés de camarões ao molho de coco, dendê e especiarias. Acompanha arroz, farofa de banana e molhinho de pimenta.",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893081446aa6acf06a03a.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 39
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 72
+                },
+                {
+                  "nome": "Família",
+                  "preco": 136
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Arroz de Camarão",
+          "descricao": "Filés de camarões refogados, molho de coco, dendê e especiarias, arroz e molho de pimenta da casa à parte. Acompanha farofa de banana.",
+          "preco": 42,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893082296aa6ad450d846.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 42
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 76
+                },
+                {
+                  "nome": "Família",
+                  "preco": 136
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe ao Molho de Camarão",
+          "descricao": "Filés de peixe do dia temperados e assados regados com filés de camarões ao molho de coco, dendê, verduras e especiarias. Acompanha arroz branco e farofa agridoce.",
+          "preco": 56,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893085836aa6aea7bd0f5.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 56
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 94
+                },
+                {
+                  "nome": "Família",
+                  "preco": 179
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Carbonara de Camarão",
+          "descricao": "Espaguete ao molho carbonara com creme de leite, parmesão, pimenta-do-reino, camarões salteados no azeite e bacon frito.",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893086706aa6aefe7ac27.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 39
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 72
+                },
+                {
+                  "nome": "Família",
+                  "preco": 144
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Camarão Hot",
+          "descricao": "Fettuccine, filés de camarões flambados na cachaça, pimenta-biquinho, tomates-cereja, pimenta calabresa, alho frito, castanha de caju e cebolinha.",
+          "preco": 44,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893086256aa6aed1ce11a.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 44
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 79
+                },
+                {
+                  "nome": "Família",
+                  "preco": 158
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Entradas & Petiscos",
+      "descricao": "Pequenas delícias e porções perfeitas para começar sua experiência e partilhar momentos.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17904345166ab7dcd45eb1a.jpeg",
+      "itens": [
+        {
+          "nome": "Espetinhos de Camarão",
+          "descricao": "Acompanha manteiguinha temperada.",
+          "preco": 18,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1771771173699b152598efc.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Moquequinha",
+          "descricao": "Mini moqueca feita com filé de peixe do dia, leite de coco, dendê, verduras, porção de arroz e pimenta à parte.",
+          "preco": 22,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/174198383467d4905aeac6b.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Batata da Chefe",
+          "descricao": "Batata frita, sequinha e dourada com especiarias da chefe, levemente picante e muito saborosa. Acompanha molho.",
+          "preco": 18,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1748276219683493fb725bf.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "250g",
+                  "preco": 18
+                },
+                {
+                  "nome": "500g",
+                  "preco": 29
+                }
+              ]
+            },
+            {
+              "nome": "E o molhinho?",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Catchup",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maionese",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maionese de Alho",
+                  "adicional": 2
+                },
+                {
+                  "nome": "Molho da Chefe",
+                  "adicional": 2
+                },
+                {
+                  "nome": "Molho de Pimenta",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Molho Rosé",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Molho verde",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Mostarda",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Mostarda e mel",
+                  "adicional": 4
+                },
+                {
+                  "nome": "Não quero molho!",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Verrine de Camarão",
+          "descricao": "Filés de camarões temperados e salteados em azeite, tomates-cerejas confitados. Acompanha bolachas de pastel bem crocantes.",
+          "preco": 24,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1771771308699b15ace7e98.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Batata 5 molhos",
+          "descricao": "Batata frita, molho da chefe (picante), molho verde, molho de alho, catchup e molho cheddar.",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823328186a3c3d92eb1c7.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "500g",
+                  "preco": 39
+                },
+                {
+                  "nome": "700g",
+                  "preco": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Iscas de Peixe",
+          "descricao": "Tiras de filé de peixe do dia temperados, empanados e fritos. Acompanham molho à escolha.",
+          "preco": 22,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1748277523683499138f82f.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "06 unidades",
+                  "preco": 22
+                },
+                {
+                  "nome": "12 unidades",
+                  "preco": 39
+                },
+                {
+                  "nome": "24 unidades",
+                  "preco": 68
+                }
+              ]
+            },
+            {
+              "nome": "E o molhinho?",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Catchup",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maionese",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maionese de Alho",
+                  "adicional": 2
+                },
+                {
+                  "nome": "Molho da Chefe",
+                  "adicional": 2
+                },
+                {
+                  "nome": "Molho de Pimenta",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Molho Rosé",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Molho verde",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Mostarda",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Mostarda e mel",
+                  "adicional": 4
+                },
+                {
+                  "nome": "Não quero molho!",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Frutos do Mar",
+      "descricao": "O melhor do mar em pratos sofisticados e cheios de sabor. Frescor e leveza preparados de um jeito especial para lhe surpreender.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17904397656ab7f155118ed.jpeg",
+      "itens": [
+        {
+          "nome": "Camarão da Baiana",
+          "descricao": "Filés de camarões ao molho de coco, dendê e especiarias. Acompanha arroz, farofa de banana e molhinho de pimenta.",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893081446aa6acf06a03a.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 39
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 72
+                },
+                {
+                  "nome": "Família",
+                  "preco": 136
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe Veleiro",
+          "descricao": "Filés de peixe do dia temperados e grelhados no azeite com arroz caldoso de peixe, bananas assadas e farofa de castanhas.",
+          "preco": 48,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893085076aa6ae5ba1f77.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 48
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 83
+                },
+                {
+                  "nome": "Família",
+                  "preco": 149
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Arroz de Camarão",
+          "descricao": "Filés de camarões refogados, molho de coco, dendê e especiarias, arroz e molho de pimenta da casa à parte. Acompanha farofa de banana.",
+          "preco": 42,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893082296aa6ad450d846.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 42
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 76
+                },
+                {
+                  "nome": "Família",
+                  "preco": 136
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe do Rei",
+          "descricao": "Filés de peixe assados com crosta de panko, legumes da estação temperados e salteados no azeite, arroz com alho e farofa de banana com passas.",
+          "preco": 52,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17830396506a4706a26fc49.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 52
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 85
+                },
+                {
+                  "nome": "Família",
+                  "preco": 159
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe Costeiro",
+          "descricao": "Filé de peixe do dia empanado e frito, aioli de limão, arroz branco, salada coleslaw e batata rústica.",
+          "preco": 52,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823527876a3c8b939112c.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 52
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 98
+                },
+                {
+                  "nome": "Família",
+                  "preco": 196
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe Amanteigado",
+          "descricao": "Filés de peixe do dia grelhados com manteiga e ervas, arroz de brócolis, batata frita, vinagrete e farofa.",
+          "preco": 58,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893084636aa6ae2f678db.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 58
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 110
+                },
+                {
+                  "nome": "Família",
+                  "preco": 214
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe ao Molho de Camarão",
+          "descricao": "Filés de peixe do dia temperados e assados regados com filés de camarões ao molho de coco, dendê, verduras e especiarias. Acompanha arroz branco e farofa agridoce.",
+          "preco": 56,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893085836aa6aea7bd0f5.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 56
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 94
+                },
+                {
+                  "nome": "Família",
+                  "preco": 179
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Panelinha de Frutos do Mar",
+          "descricao": "Feita com camarões, filé de peixe do dia em cubos, verduras frescas, leite de coco, toque de dendê e especiarias. Acompanha arroz branco e farofa de banana com passas.",
+          "preco": 89,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893083286aa6ada8bb968.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Duo",
+                  "preco": 89
+                },
+                {
+                  "nome": "Família",
+                  "preco": 172
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peixe à Delícia",
+          "descricao": "Filés de peixe do dia temperados e fritos entre camadas de molho branco Poseidon, fatias de banana douradinhas e queijo muçarela. Gratinado com mais muçarela, parmesão e salsinha; acompanha arroz branco e farofa de banana ou batata palha, você escolhe.",
+          "preco": 84,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17482919256834d1558161e.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Duo",
+                  "preco": 84
+                },
+                {
+                  "nome": "Família",
+                  "preco": 152
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Camarão Internacional",
+          "descricao": "Filés de camarões refogados, molho branco especial da casa, arroz, presunto em cubos e ervilhas frescas. Gratinado com muçarela, acompanha batata palha.",
+          "preco": 49,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893083776aa6add98e067.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 49
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 89
+                },
+                {
+                  "nome": "Família",
+                  "preco": 168
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Massas Exclusivas",
+      "descricao": "Massas com ingredientes delicadamente preparados, molhos marcantes e combinações leves e com personalidade.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17823534416a3c8e21209d0.jpeg",
+      "itens": [
+        {
+          "nome": "Camarão Hot",
+          "descricao": "Fettuccine, filés de camarões flambados na cachaça, pimenta-biquinho, tomates-cereja, pimenta calabresa, alho frito, castanha de caju e cebolinha.",
+          "preco": 44,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893086256aa6aed1ce11a.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 44
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 79
+                },
+                {
+                  "nome": "Família",
+                  "preco": 158
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Carbonara de Camarão",
+          "descricao": "Espaguete ao molho carbonara com creme de leite, parmesão, pimenta-do-reino, camarões salteados no azeite e bacon frito.",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893086706aa6aefe7ac27.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 39
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 72
+                },
+                {
+                  "nome": "Família",
+                  "preco": 144
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Camarão Provençal",
+          "descricao": "Espaguete al dente, filés de camarões ao molho rústico de tomates, manjericão, tomate-cereja e parmesão.",
+          "preco": 46,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893087086aa6af248046c.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 46
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 84
+                },
+                {
+                  "nome": "Família",
+                  "preco": 168
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Fettuccine à Delícia",
+          "descricao": "Fettuccine com camarões flambados na vodca, brócolis frescos, molho branco Poseidon, toque de água de coco e alho frito.",
+          "preco": 45,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893087446aa6af48c708d.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 45
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 84
+                },
+                {
+                  "nome": "Família",
+                  "preco": 168
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Carnes",
+      "descricao": "Carnes suculentas e receitas reconfortantes, com cortes bem preparados e acompanhamentos que valorizam os sabores da terra.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/174827401268348b5c53daf.jpeg",
+      "itens": [
+        {
+          "nome": "Maminha no Alho Completa",
+          "descricao": "Maminha no alho grelhada, batata frita da Chefe, picles de cebola e arroz de brócolis.",
+          "preco": 86,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893088146aa6af8ee2df8.jpeg",
+          "tags": [
+            "mais_vendido"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Duo",
+                  "preco": 86
+                },
+                {
+                  "nome": "Família",
+                  "preco": 163
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Terra & Mar",
+          "descricao": "200g de maminha grelhada ao ponto com manteiga e alho e 200g de filé de camarões salteados também na manteiga. Acompanha arroz de castanhas, farofa de maracujá e legumes rústicos.",
+          "preco": 114,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17893088556aa6afb707fc8.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Duo",
+                  "preco": 114
+                },
+                {
+                  "nome": "Família",
+                  "preco": 219
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Especial da Chefe",
+          "descricao": "Maminha grelhada, arroz cremoso da chefe com muçarela e farofinha de bacon, batata rústica temperada, salada fresca e salsa.",
+          "preco": 118,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823545956a3c92a30cc87.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Duo",
+                  "preco": 118
+                },
+                {
+                  "nome": "Família",
+                  "preco": 228
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Cheiro de Café e Afeto",
+      "descricao": "Opções frescas, reconfortantes e super recheadas para um café da manhã ou lanche da tarde inesquecível.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17926399226ad983b2e9886.jpeg",
+      "itens": [
+        {
+          "nome": "Pão de Queijo",
+          "descricao": "6 unidades de pão de queijo fresquinho e quente.",
+          "preco": 10,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17898536916aaefffb56917.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Pão Pizza",
+          "descricao": "Pão, manteiga, queijo, presunto, tomate, orégano e azeite.",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/175639530468b0772897d86.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o pão",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Pão de forma tradicional",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão de forma integral",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão carioca",
+                  "adicional": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Pão com Ovos e Bacon",
+          "descricao": "3 fatias de pão, manteiga, ovos moles, bacon frito e gergelim.",
+          "preco": 15,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/175639525068b076f28feb7.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o pão",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Pão de forma tradicional",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão de forma integral",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão carioca",
+                  "adicional": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Croc Monsieur",
+          "descricao": "Fatias de pão assadas com manteiga, queijo muçarela, presunto e molho bechamel, finalizado com mais molho e queijo gratinado.",
+          "preco": 16,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823556876a3c96e7947d1.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Croc Poseidon",
+          "descricao": "Pão, filés de camarões, queijo muçarela, requeijão, molho bechamel, cebolinha e páprica defumada.",
+          "preco": 20,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17926912476ada4c2f4014a.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha o pão",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Pão de forma tradicional",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão de forma integral",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Pão carioca",
+                  "adicional": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Quiche Caprese",
+          "descricao": "Massa delicada com tomatinhos, manjericão, queijo muçarela e parmesão.",
+          "preco": 16,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17837134896a514ed1c8d37.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Pão Cascudo Frango",
+          "descricao": "Pão carioca com crosta de queijo muçarela, filé de peito de frango grelhado e trinchado, vinagrete, alface e mais queijo maçaricado. Acompanha molho verde.",
+          "preco": 24,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17898534466aaeff069cebd.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Pão Cascudo Camarão",
+          "descricao": "Pão carioca com crosta de queijo muçarela, filés de camarões temperados e salteados em azeite, vinagrete, alface e mais queijo maçaricado. Acompanha molho verde.",
+          "preco": 32,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17898536496aaeffd15466d.jpeg",
+          "tags": [
+            "novidade"
+          ],
+          "opcoes": []
+        },
+        {
+          "nome": "Café",
+          "descricao": "Café puro com ou sem açúcar.",
+          "preco": 6,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/177119257669924100b79f8.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Café Latte",
+          "descricao": "Café puro com leite. Já vai adoçado, avise-nos se não quiser açúcar.",
+          "preco": 8,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1771192804699241e437f01.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Café Mocha",
+          "descricao": "Café puro, leite e ganache de chocolate.",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17889901546aa1d2ca97a54.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Cappuccino de Chocolate",
+          "descricao": "Café puro, leite, leite em pó, chocolate em pó 50% Sicao, açúcar e toque de canela opcional.",
+          "preco": 14,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1771193297699243d155895.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Cappuccino com Nutella",
+          "descricao": "Café puro, leite, leite em pó, chocolate em pó Sicao 50% e Nutella.",
+          "preco": 19,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927056086ada84484c48c.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Chocolate Quente",
+          "descricao": "Chocolate em barra, chocolate em pó Sicao 50%, leite condensado, creme de leite, leite; acompanha marshmallows.",
+          "preco": 15,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927103066ada96a20be55.jpeg",
+          "tags": [],
+          "opcoes": []
+        }
+      ]
+    },
+    {
+      "nome": "Combos de Café",
+      "descricao": "Seleções completas e práticas que combinam o melhor dos nossos cafés ou bebidas refrescantes.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17903678616ab6d875eaabe.jpeg",
+      "itens": [
+        {
+          "nome": "BOM DIA!",
+          "descricao": "3 fatias de pão assadas com manteiga, ovos moles e bacon + um café latte. Pra começar bem.",
+          "preco": 22,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927099836ada955f0fe64.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "PAUSA PRO CAFÉ",
+          "descricao": "Croc monsieur bem caprichado com um café latte.",
+          "preco": 23,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927100106ada957ae5f6a.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "DIA ESPECIAL",
+          "descricao": "Um Croc Poseidon com queijo e camarão + um cappuccino de chocolate. Pra deixar seu dia especial.",
+          "preco": 33,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927100316ada958f37721.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "ENERGIA EXTRA",
+          "descricao": "Um pão pizza (queijo, presunto, tomate, orégano e pão assado com manteiga) + uma vitamina de banana de 300ml.",
+          "preco": 23,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927073806ada8b34456e0.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "FORMIGA",
+          "descricao": "1 fatia de brownie + 1 chocolate quente.",
+          "preco": 23,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927076916ada8c6b80b95.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "FELICIDADE",
+          "descricao": "Pão cascudo de frango bem recheado + brownie bem chocolatudo + refri lata 350ml (Coca, Guaraná ou Sprite, normal ou zero).",
+          "preco": 39,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17927090796ada91d73b89c.jpeg",
+          "tags": [],
+          "opcoes": []
+        }
+      ]
+    },
+    {
+      "nome": "Doceria Poseidon",
+      "descricao": "Finalizações irresistíveis e doces memórias para adoçar qualquer momento do seu dia.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17926401466ad98492dc403.jpeg",
+      "itens": [
+        {
+          "nome": "Brownie",
+          "descricao": "O melhor brownie da Messejana.",
+          "preco": 9,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17716297316998eca3233aa.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Deseja adicionais?",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Sorvete de Ninho",
+                  "adicional": 9
+                },
+                {
+                  "nome": "Ninho com Nutella",
+                  "adicional": 6
+                },
+                {
+                  "nome": "Ninho com chocolate",
+                  "adicional": 4
+                },
+                {
+                  "nome": "Só o brownie mesmo",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Duna Branca",
+          "descricao": "Cocada cremosa com crostinha e sorvete de tapioca.",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823460746a3c715ada53d.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Individual",
+                  "preco": 12
+                },
+                {
+                  "nome": "Duo",
+                  "preco": 22
+                },
+                {
+                  "nome": "Família",
+                  "preco": 44
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Bebidas",
+      "descricao": "Sucos refrescantes, vitaminas cremosas, coquetéis e cervejas geladas para brindar a vida.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/174844599268372b28e2353.jpeg",
+      "itens": [
+        {
+          "nome": "Sucos",
+          "descricao": "Sucos feitos de frutas frescas, nada de polpa.",
+          "preco": 9,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/174844632568372c7554378.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "300ml",
+                  "preco": 9
+                },
+                {
+                  "nome": "1 litro",
+                  "preco": 17
+                }
+              ]
+            },
+            {
+              "nome": "E o sabor?",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Abacaxi",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Abacaxi com Hortelã",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Acerola",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Goiaba com Limão",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Laranja",
+                  "adicional": 3
+                },
+                {
+                  "nome": "Limonada",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maracujá",
+                  "adicional": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Vitaminas",
+          "descricao": "Vitaminas feitas com frutas frescas, leite em pó, açúcar e gelo.",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1770940323698e67a39c7df.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o tamanho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "300ml",
+                  "preco": 12
+                },
+                {
+                  "nome": "1 litro",
+                  "preco": 24
+                }
+              ]
+            },
+            {
+              "nome": "Escolha o sabor",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Açaí",
+                  "adicional": 3
+                },
+                {
+                  "nome": "Banana",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Mamão",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Goiaba",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Manga",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Maracujá",
+                  "adicional": 3
+                },
+                {
+                  "nome": "Morango",
+                  "adicional": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Refrigerante Lata",
+          "descricao": "",
+          "preco": 7,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/174844669268372de4123b6.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o sabor",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Coca-Cola Zero",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Sprite ou Soda",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Refrigerantes 1 litro",
+          "descricao": "1 litro",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/174844717868372fca0bf6f.jpeg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Escolha o sabor",
+              "min": 1,
+              "max": 4,
+              "opcoes": [
+                {
+                  "nome": "Coca-Cola",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Coca-Cola Zero",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Guaraná",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Água",
+          "descricao": "",
+          "preco": 4,
+          "imagem": "https://instadelivery-public.nyc3.digitaloceanspaces.com/images/du9FSQBXRnlmV2v3Dhi49oiJz5Y7czghqn5qC01z.jpg",
+          "tags": [],
+          "opcoes": [
+            {
+              "nome": "Com ou sem gás",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Sem gás",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Com gás",
+                  "adicional": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Cervejas",
+          "descricao": "",
+          "preco": 10,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/174844776768373217e0d9d.jpeg",
+          "tags": [
+            "+18"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha sua gelada",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Stella Artois 330ml",
+                  "preco": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Caipirinha",
+          "descricao": "",
+          "preco": 8,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1748451556683740e4dd718.jpeg",
+          "tags": [
+            "novidade",
+            "+18"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha sua caipirinha",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Limão",
+                  "preco": 8
+                },
+                {
+                  "nome": "Maracujá",
+                  "preco": 10
+                },
+                {
+                  "nome": "Morango",
+                  "preco": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Caipiroska",
+          "descricao": "Feita com vodka Smirnoff e frutas frescas.",
+          "preco": 10,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/177111780369911ceb22c1f.jpeg",
+          "tags": [
+            "+18"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha sua caipiroska",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Limão",
+                  "preco": 10
+                },
+                {
+                  "nome": "Maracujá",
+                  "preco": 12
+                },
+                {
+                  "nome": "Morango",
+                  "preco": 18
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Vinhos",
+      "descricao": "",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/1752879941687ad345c6c5f.jpeg",
+      "itens": [
+        {
+          "nome": "Quinta do Morgado",
+          "descricao": "Branco ou tinto suave.",
+          "preco": 36,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1769912580697eb90495230.jpeg",
+          "tags": [
+            "+18"
+          ],
+          "opcoes": [
+            {
+              "nome": "Escolha seu vinho",
+              "min": 1,
+              "max": 1,
+              "opcoes": [
+                {
+                  "nome": "Branco suave",
+                  "adicional": 0
+                },
+                {
+                  "nome": "Tinto suave",
+                  "adicional": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Miolo Seleção",
+          "descricao": "Sauvignon Blanc.",
+          "preco": 78,
+          "imagem": "https://instadelivery-public.nyc3.digitaloceanspaces.com/images/P2EYj53MB9I7Rv7803l0m4VDoTNqFJseyKF6U7qL.jpeg",
+          "tags": [
+            "+18"
+          ],
+          "opcoes": []
+        }
+      ]
+    },
+    {
+      "nome": "Guarnições e Molhos extras",
+      "descricao": "Escolha seus acompanhamentos favoritos como extras e personalize sua experiência.",
+      "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/groups/17823574926a3c9df4d40cd.jpeg",
+      "itens": [
+        {
+          "nome": "Arroz Caldoso de Peixe",
+          "descricao": "Arroz feito com caldo de peixe, verduras frescas, leite de coco e toque de dendê.",
+          "preco": 22,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823581926a3ca0b0cdfc7.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Arroz de Brócolis",
+          "descricao": "Arroz refogado com brócolis frescos e temperos.",
+          "preco": 17,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823584586a3ca1ba1aebd.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Arroz de Castanhas",
+          "descricao": "Arroz branco refogado com castanhas e temperos.",
+          "preco": 22,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823588646a3ca350b0e39.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Batata Palha",
+          "descricao": "Batata palha sequinha e crocante.",
+          "preco": 8,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823592176a3ca4b1de34c.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Farofa de Banana",
+          "descricao": "Bananas assadas com farinha da boa.",
+          "preco": 9,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823592026a3ca4a263b59.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Farofa de Castanhas",
+          "descricao": "Castanhas assadas temperadas e farinha da boa.",
+          "preco": 12,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823594006a3ca5687861f.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Legumes Rústicos",
+          "descricao": "Legumes da estação salteados na manteiga ou no azeite, você escolhe.",
+          "preco": 24,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823595346a3ca5eea58e2.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Purê de Batata",
+          "descricao": "Purê feito na casa, nada de industrializados.",
+          "preco": 18,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823597976a3ca6f5d3ded.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Batata Rústica",
+          "descricao": "Batata temperada salteada no azeite ou na manteiga, você escolhe.",
+          "preco": 18,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823598896a3ca75146814.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Salada Fresca",
+          "descricao": "Saladinha verde com temperos e azeite.",
+          "preco": 15,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823600146a3ca7ced339e.jpeg",
+          "tags": [],
+          "opcoes": []
+        },
+        {
+          "nome": "Salada Coleslaw",
+          "descricao": "Repolho, cenoura, cebola, temperos, maionese e creme de leite.",
+          "preco": 16,
+          "imagem": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/17823601516a3ca85781aee.jpeg",
+          "tags": [],
+          "opcoes": []
+        }
+      ]
+    }
+  ],
+  "_nota": "preco = menor preço ('a partir de'). Em opções de tamanho, 'preco' é o preço final; em adicionais, 'adicional' soma ao preço base. tags: mais_vendido | novidade | +18"
+}
